@@ -26,6 +26,8 @@ REQUIRED_PHRASES = (
     "20 g",
     "cure 7 days",
     "Safety:",
+    "75",  # melt temperature
+    "55",  # pour temperature
 )
 
 
